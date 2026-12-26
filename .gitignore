@@ -1,0 +1,19 @@
+.DS_Store
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+*.xcarchive/
+*.ipa
+*.dSYM*
+*.p12
+*.p8
+*.cer
+*.mobileprovision
+*.provisionprofile
+.env*
+
+# Local footage and exports
+*.mp4
+*.mov
+*.zip
